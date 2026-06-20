@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "138984953869",
+    "project_id": "kulinerin-a895f",
+    "storage_bucket": "kulinerin-a895f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138984953869:android:9c1c4cbb6b2ce7de045d44",
+        "android_client_info": {
+          "package_name": "com.example.kulinerin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5UykJypB28ZIvOtpfakWU-4OquRdxpPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
